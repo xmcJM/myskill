@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档与代码一致性审查"
+  short_description: "对照现有源码审查文档遗漏、错误描述、过期信息和实现偏差"
+  default_prompt: "Use $verify-docs-against-code to compare existing documentation with the current codebase and produce a discrepancy report with omissions, incorrect claims, and stale details."

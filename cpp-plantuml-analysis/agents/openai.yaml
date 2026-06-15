@@ -1,0 +1,4 @@
+interface:
+  display_name: "C++ PlantUML Analyst"
+  short_description: "Generate C++ PlantUML diagrams and architecture markdown."
+  default_prompt: "Use $cpp-plantuml-analysis to analyze my C++ codebase and produce Chinese markdown with PlantUML class/sequence diagrams."

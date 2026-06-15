@@ -1,0 +1,4 @@
+interface:
+  display_name: "接口文档生成"
+  short_description: "Generate interface docs from source files"
+  default_prompt: "Use $generate-interface-docs to analyze the given files and draft interface documentation with prototypes, parameter constraints, interface limits, call guidance, and main implementation logic in pseudo-code or simple flowchart form."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand Python PyTorch"
+  short_description: "Trace PyTorch source with diagrams"
+  default_prompt: "Use $understand-python-pytorch to explain the PyTorch implementation behind this API with source files and a sequence diagram."
